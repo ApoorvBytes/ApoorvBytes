@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="assets/hero.svg?v=6" width="100%" alt="Apoorv Khobragade — Full Stack Developer" />
+<img src="assets/hero.svg?v=7" width="100%" alt="Apoorv Khobragade — Full Stack Developer" />
 
-<img src="assets/about-life.svg?v=6" width="100%" alt="About Apoorv — skills and beyond code" />
+<img src="assets/about-life.svg?v=7" width="100%" alt="About Apoorv — skills and beyond code" />
 
-<img src="assets/stack.svg?v=6" width="100%" alt="Technology stack — orbit visualization" />
+<img src="assets/stack.svg?v=7" width="100%" alt="Technology stack — orbit visualization" />
 
-<img src="assets/id-dashboard.svg?v=6" width="100%" alt="Developer ID card — Apoorv Khobragade" />
+<img src="assets/id-dashboard.svg?v=7" width="100%" alt="Developer ID card — Apoorv Khobragade" />
 
-<img src="assets/projects.svg?v=6" width="100%" alt="Featured projects — MIRA, LUMORA, CARBON" />
+<img src="assets/projects.svg?v=7" width="100%" alt="Featured projects — MIRA, LUMORA, CARBON" />
 
-<img src="assets/connect.svg?v=6" width="100%" alt="Connect with Apoorv" />
+<img src="assets/connect.svg?v=7" width="100%" alt="Connect with Apoorv" />
 
 </div>
 
