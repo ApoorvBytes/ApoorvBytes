@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/profile.png?v=6" width="180" height="180" alt="Portrait of Apoorv Khobragade" />
-
 <img src="assets/hero.svg?v=6" width="100%" alt="Apoorv Khobragade — Full Stack Developer" />
 
 <img src="assets/about-life.svg?v=6" width="100%" alt="About Apoorv — skills and beyond code" />
