@@ -1,1 +1,82 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-label="About Apoorv â€” skills and interests"><defs><linearGradient id="abg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080808"/><stop offset="1" stop-color="#120408"/></linearGradient><linearGradient id="aneon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF1744"/><stop offset="1" stop-color="#B00020"/></linearGradient><filter id="aglow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="agrid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#FF1744" stroke-opacity="0.05" stroke-width="0.6"/></pattern><style>@keyframes arise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}@keyframes apulse{0%,100%{opacity:0.4}50%{opacity:1}}.ar1{animation:arise 0.7s 0.1s ease-out both}.ar2{animation:arise 0.7s 0.25s ease-out both}.ar3{animation:arise 0.7s 0.4s ease-out both}.ar4{animation:arise 0.7s 0.55s ease-out both}.ar5{animation:arise 0.7s 0.7s ease-out both}.ar6{animation:arise 0.7s 0.85s ease-out both}.apulse{animation:apulse 2.8s ease-in-out infinite}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs><rect width="1000" height="420" fill="url(#abg)"/><rect width="1000" height="420" fill="url(#agrid)"/><rect x="0" y="0" width="1000" height="4" fill="url(#aneon)"/><text x="52" y="56" font-family="ui-monospace,Consolas,monospace" font-size="11" letter-spacing="3" fill="#FF1744" class="ar1">// 01 â€” BEHIND THE BUILD</text><text x="52" y="108" font-family="ui-sans-serif,Segoe UI,Arial,sans-serif" font-size="34" font-weight="800" fill="#F5F5F5" class="ar2">Not just writing code.</text><text x="52" y="148" font-family="ui-sans-serif,Segoe UI,Arial,sans-serif" font-size="16" fill="#A8A8A8" class="ar3">I build complete product experiences â€” from interface to infrastructure.</text><text x="52" y="170" font-family="ui-sans-serif,Segoe UI,Arial,sans-serif" font-size="16" fill="#A8A8A8" class="ar3">Focused on full-stack development, AI integration, and data-driven products.</text><path d="M52 192 L520 192" stroke="url(#aneon)" stroke-width="1.5" fill="none"/><!-- capability cards row 1 --><rect x="52" y="208" width="204" height="72" rx="12" fill="#151010" stroke="#FF1744" stroke-width="1.2" class="ar4"/><rect x="52" y="208" width="4" height="72" rx="2" fill="url(#aneon)"/><text x="68" y="230" font-family="ui-sans-serif,Segoe UI,Arial,sans-serif" font-size="11" fill="#FF1744" letter-spacing="1.5" class="ar4">FULL STACK</text><text x="68" y="252" font-family="ui-sans-serif,Segoe UI,Arial,sans-serif" font-size="14" fill="#F5F5F5">React Â· Node Â· Express</text><text x="68" y="270" font-family="ui-sans-serif,Segoe UI,Arial,sans-serif" font-size="13" fill="#A8A8A8">Supabase Â· PostgreSQL</text><rect x="268" y="208" width="204" height="72" rx="12" fill="#151010" stroke="#B00020" stroke-width="1.2" class="ar4"/><rect x="268" y="208" width="4" height="72" rx="2" fill="url(#aneon)"/><text x="284" y="230" font-family="ui-sans-serif,Segoe UI,Arial,sans-serif" font-size="11" fill="#FF1744" letter-spacing="1.5" class="ar4">AI &amp; DATA</text><text x="284" y="252" font-family="ui-sans-serif,Segoe UI,Arial,sans-serif" font-size="14" fill="#F5F5F5">Python Â· Flask Â· ML</text><text x="284" y="270" font-family="ui-sans-serif,Segoe UI,Arial,sans-serif" font-size="13" fill="#A8A8A8">Chart.js Â· Data Analysis</text><rect x="484" y="208" width="204" height="72" rx="12" fill="#151010" stroke="#B00020" stroke-width="1.2" class="ar5"/><rect x="484" y="208" width="4" height="72" rx="2" fill="url(#aneon)"/><text x="500" y="230" font-family="ui-sans-serif,Segoe UI,Arial,sans-serif" font-size="11" fill="#FF1744" letter-spacing="1.5" class="ar5">PRODUCT</text><text x="500" y="252" font-family="ui-sans-serif,Segoe UI,Arial,sans-serif" font-size="14" fill="#F5F5F5">UI/UX Â· Prototyping</text><text x="500" y="270" font-family="ui-sans-serif,Segoe UI,Arial,sans-serif" font-size="13" fill="#A8A8A8">Figma Â· Systems Design</text><rect x="700" y="208" width="248" height="72" rx="12" fill="#151010" stroke="#B00020" stroke-width="1.2" class="ar5"/><rect x="700" y="208" width="4" height="72" rx="2" fill="url(#aneon)"/><text x="716" y="230" font-family="ui-sans-serif,Segoe UI,Arial,sans-serif" font-size="11" fill="#FF1744" letter-spacing="1.5" class="ar5">ENGINEERING</text><text x="716" y="252" font-family="ui-sans-serif,Segoe UI,Arial,sans-serif" font-size="14" fill="#F5F5F5">Git Â· REST APIs Â· CLI</text><text x="716" y="270" font-family="ui-sans-serif,Segoe UI,Arial,sans-serif" font-size="13" fill="#A8A8A8">Vercel Â· Netlify Â· npm</text><!-- beyond code section --><text x="52" y="324" font-family="ui-monospace,Consolas,monospace" font-size="11" letter-spacing="3" fill="#FF1744" class="ar6">// 01B â€” BEYOND CODE</text><text x="52" y="362" font-family="ui-sans-serif,Segoe UI,Arial,sans-serif" font-size="16" fill="#A8A8A8" class="ar6">[ Edit this section with your hobbies, interests &amp; things you enjoy outside engineering ]</text><rect x="52" y="378" width="900" height="2" rx="1" fill="#FF1744" fill-opacity="0.18"/></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-label="About Apoorv — skills and interests">
+<defs>
+  <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#080808"/>
+    <stop offset="1" stop-color="#120408"/>
+  </linearGradient>
+  <linearGradient id="aneon">
+    <stop offset="0" stop-color="#FF1744"/>
+    <stop offset="1" stop-color="#B00020"/>
+  </linearGradient>
+  <pattern id="agrid" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M30 0H0V30" fill="none" stroke="#FF1744" stroke-opacity=".05" stroke-width=".6"/>
+  </pattern>
+  <style>
+    @keyframes arise {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes apulse {
+      0%,100% { opacity: .4; }
+      50% { opacity: 1; }
+    }
+    .ar1 { animation: arise .7s .1s ease-out both; }
+    .ar2 { animation: arise .7s .25s ease-out both; }
+    .ar3 { animation: arise .7s .4s ease-out both; }
+    .ar4 { animation: arise .7s .55s ease-out both; }
+    .ar5 { animation: arise .7s .7s ease-out both; }
+    .ar6 { animation: arise .7s .85s ease-out both; }
+    @media(prefers-reduced-motion:reduce) {
+      * { animation:none!important; }
+    }
+  </style>
+</defs>
+
+<rect width="1000" height="420" fill="url(#abg)"/>
+<rect width="1000" height="420" fill="url(#agrid)"/>
+<rect width="1000" height="4" fill="url(#aneon)"/>
+
+<text x="52" y="56" font-family="monospace" font-size="11" letter-spacing="3" fill="#FF1744" class="ar1">// 01 — BEHIND THE BUILD</text>
+
+<text x="52" y="108" font-family="Arial,sans-serif" font-size="34" font-weight="800" fill="#F5F5F5" class="ar2">Not just writing code.</text>
+
+<text x="52" y="148" font-family="Arial,sans-serif" font-size="16" fill="#A8A8A8" class="ar3">I build complete product experiences — from interface to infrastructure.</text>
+<text x="52" y="170" font-family="Arial,sans-serif" font-size="16" fill="#A8A8A8" class="ar3">Focused on full-stack development, AI integration, and data-driven products.</text>
+
+<path d="M52 192H520" stroke="url(#aneon)" stroke-width="1.5"/>
+
+<!-- FULL STACK -->
+<rect x="52" y="208" width="204" height="72" rx="12" fill="#151010" stroke="#FF1744" stroke-width="1.2" class="ar4"/>
+<rect x="52" y="208" width="4" height="72" rx="2" fill="url(#aneon)"/>
+<text x="68" y="230" font-family="Arial,sans-serif" font-size="11" fill="#FF1744" letter-spacing="1.5">FULL STACK</text>
+<text x="68" y="252" font-family="Arial,sans-serif" font-size="14" fill="#F5F5F5">React · Node · Express</text>
+<text x="68" y="270" font-family="Arial,sans-serif" font-size="13" fill="#A8A8A8">Supabase · PostgreSQL</text>
+
+<!-- AI AND DATA -->
+<rect x="268" y="208" width="204" height="72" rx="12" fill="#151010" stroke="#B00020" stroke-width="1.2" class="ar4"/>
+<rect x="268" y="208" width="4" height="72" rx="2" fill="url(#aneon)"/>
+<text x="284" y="230" font-family="Arial,sans-serif" font-size="11" fill="#FF1744" letter-spacing="1.5">AI &amp; DATA</text>
+<text x="284" y="252" font-family="Arial,sans-serif" font-size="14" fill="#F5F5F5">Python · Flask · ML</text>
+<text x="284" y="270" font-family="Arial,sans-serif" font-size="13" fill="#A8A8A8">Chart.js · Data Analysis</text>
+
+<!-- PRODUCT -->
+<rect x="484" y="208" width="204" height="72" rx="12" fill="#151010" stroke="#B00020" stroke-width="1.2" class="ar5"/>
+<rect x="484" y="208" width="4" height="72" rx="2" fill="url(#aneon)"/>
+<text x="500" y="230" font-family="Arial,sans-serif" font-size="11" fill="#FF1744" letter-spacing="1.5">PRODUCT</text>
+<text x="500" y="252" font-family="Arial,sans-serif" font-size="14" fill="#F5F5F5">UI/UX · Prototyping</text>
+<text x="500" y="270" font-family="Arial,sans-serif" font-size="13" fill="#A8A8A8">Figma · Systems Design</text>
+
+<!-- ENGINEERING -->
+<rect x="700" y="208" width="248" height="72" rx="12" fill="#151010" stroke="#B00020" stroke-width="1.2" class="ar5"/>
+<rect x="700" y="208" width="4" height="72" rx="2" fill="url(#aneon)"/>
+<text x="716" y="230" font-family="Arial,sans-serif" font-size="11" fill="#FF1744" letter-spacing="1.5">ENGINEERING</text>
+<text x="716" y="252" font-family="Arial,sans-serif" font-size="14" fill="#F5F5F5">Git · REST APIs · CLI</text>
+<text x="716" y="270" font-family="Arial,sans-serif" font-size="13" fill="#A8A8A8">Vercel · Netlify · npm</text>
+
+<!-- BEYOND CODE -->
+<text x="52" y="324" font-family="monospace" font-size="11" letter-spacing="3" fill="#FF1744" class="ar6">// 01B — BEYOND CODE</text>
+<text x="52" y="362" font-family="Arial,sans-serif" font-size="16" fill="#A8A8A8" class="ar6">[ Add your hobbies, interests &amp; things you enjoy outside engineering ]</text>
+
+<rect x="52" y="378" width="900" height="2" rx="1" fill="#FF1744" fill-opacity=".18"/>
+</svg>
