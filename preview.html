@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Apoorv Khobragade — GOD MODE Profile Preview</title>
+<title>Apoorv Khobragade — Profile Preview</title>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   body { background: #080808; color: #F5F5F5; font-family: ui-sans-serif, Segoe UI, Arial, sans-serif; }
@@ -11,6 +11,7 @@
   .section { margin-bottom: 12px; border-radius: 18px; overflow: hidden; border: 1px solid #2a0a10; }
   .section img { width: 100%; display: block; }
   header { text-align: center; padding: 32px 0 20px; border-bottom: 1px solid #1a0508; margin-bottom: 24px; }
+  .profile-photo { width: 180px; height: 180px; object-fit: cover; border-radius: 50%; border: 2px solid #FF1744; display: block; margin: 0 auto 16px; }
   header h1 { font-size: 22px; color: #FF1744; letter-spacing: 4px; font-weight: 900; }
   header p { color: #A8A8A8; font-size: 13px; margin-top: 8px; }
   .links { text-align: center; padding: 32px 0; border-top: 1px solid #1a0508; margin-top: 8px; }
@@ -23,65 +24,34 @@
   .projects-table td a { color: #FF1744; text-decoration: none; font-weight: 700; }
   .projects-table td a:hover { text-decoration: underline; }
   .projects-table tr:last-child td { border-bottom: none; }
+  @media (max-width: 600px) { .container { padding: 16px 8px; } .profile-photo { width: 140px; height: 140px; } .projects-table { display: block; overflow-x: auto; } }
 </style>
 </head>
 <body>
 <div class="container">
   <header>
+    <img class="profile-photo" src="assets/profile.png?v=6" alt="Portrait of Apoorv Khobragade" />
     <h1>// GOD MODE PROFILE PREVIEW</h1>
     <p>MIDNIGHT CRIMSON · Apoorv Khobragade · 2026</p>
   </header>
 
-  <div class="section">
-    <img src="assets/hero.svg?v=4" alt="Hero section" loading="eager" />
-  </div>
-
-  <div class="section">
-    <img src="assets/about-life.svg?v=4" alt="About section" loading="lazy" />
-  </div>
-
-  <div class="section">
-    <img src="assets/stack.svg?v=4" alt="Stack section" loading="lazy" />
-  </div>
-
-  <div class="section">
-    <img src="assets/id-dashboard.svg?v=4" alt="ID Card section" loading="lazy" />
-  </div>
-
-  <div class="section">
-    <img src="assets/projects.svg?v=4" alt="Projects section" loading="lazy" />
-  </div>
-
-  <div class="section">
-    <img src="assets/connect.svg?v=4" alt="Connect section" loading="lazy" />
-  </div>
+  <div class="section"><img src="assets/hero.svg?v=6" alt="Hero section" loading="eager" /></div>
+  <div class="section"><img src="assets/about-life.svg?v=6" alt="About section" loading="lazy" /></div>
+  <div class="section"><img src="assets/stack.svg?v=6" alt="Stack section" loading="lazy" /></div>
+  <div class="section"><img src="assets/id-dashboard.svg?v=6" alt="ID Card section" loading="lazy" /></div>
+  <div class="section"><img src="assets/projects.svg?v=6" alt="Projects section" loading="lazy" /></div>
+  <div class="section"><img src="assets/connect.svg?v=6" alt="Connect section" loading="lazy" /></div>
 
   <table class="projects-table">
-    <tr>
-      <th>Project</th>
-      <th>Description</th>
-      <th>Stack</th>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/ApoorvBytes/Mira-demo" target="_blank">MIRA</a></td>
-      <td>Full-stack imitation jewellery e-commerce with cart, wishlist, checkout &amp; JWT auth</td>
-      <td><span class="badge">React</span><span class="badge">Node.js</span><span class="badge">Supabase</span><span class="badge">Express</span></td>
-    </tr>
-    <tr>
-      <td>LUMORA</td>
-      <td><em>Repository details coming soon — update with your link</em></td>
-      <td><span class="badge">[ Stack ]</span></td>
-    </tr>
-    <tr>
-      <td>CARBON</td>
-      <td>Web-based CO&#x2082;e tracking system using ML power estimation &amp; system telemetry analytics</td>
-      <td><span class="badge">Python</span><span class="badge">Flask</span><span class="badge">ML</span><span class="badge">Chart.js</span></td>
-    </tr>
+    <tr><th>Project</th><th>Description</th><th>Stack</th></tr>
+    <tr><td><a href="https://github.com/ApoorvBytes/Mira-demo" target="_blank" rel="noopener">MIRA</a></td><td>Full-stack imitation jewellery e-commerce with cart, wishlist, checkout &amp; JWT auth</td><td><span class="badge">React</span><span class="badge">Node.js</span><span class="badge">Supabase</span><span class="badge">Express</span></td></tr>
+    <tr><td><a href="https://github.com/ApoorvBytes" target="_blank" rel="noopener">LUMORA</a></td><td>Building a polished new project experience</td><td><span class="badge">New project</span></td></tr>
+    <tr><td><a href="https://github.com/ApoorvBytes" target="_blank" rel="noopener">CARBON</a></td><td>Web-based CO&#x2082;e tracking system using ML power estimation &amp; system telemetry analytics</td><td><span class="badge">Python</span><span class="badge">Flask</span><span class="badge">ML</span><span class="badge">Chart.js</span></td></tr>
   </table>
 
   <div class="links">
-    <a href="https://github.com/ApoorvBytes" target="_blank">GitHub</a>
-    <a href="https://instagram.com/they_callme_apoorv" target="_blank">Instagram</a>
+    <a href="https://github.com/ApoorvBytes" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://instagram.com/they_callme_apoorv" target="_blank" rel="noopener">Instagram</a>
     <a href="mailto:apoorvkhobragade@gmail.com">Email</a>
   </div>
 </div>
